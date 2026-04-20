@@ -30,10 +30,10 @@ Implemented content-addressable object store with SHA-256 hashing, directory sha
 
 **Screenshot 1A: test_objects output**
 <!-- Attach: Screenshots/1A_test_objects.png -->
-![alt text](scrn-1A.jpeg)
+![alt text](scrn-1a.jpeg)
 **Screenshot 1B: Object directory structure**
 <!-- Attach: Screenshots/1B_objects_structure.png -->
-![alt text](scrn-1B.jpeg)
+![alt text](scrn-1b.jpeg)
 
 ---
 
@@ -46,11 +46,11 @@ Implemented tree serialization and construction from index, supporting nested di
 
 **Screenshot 2A: test_tree output**
 <!-- Attach: Screenshots/2A_test_tree.png -->
-![alt text](scrn-2A.jpeg)
+![alt text](scrn-2a.jpeg)
 
 **Screenshot 2B: Raw tree object format**
 <!-- Attach: Screenshots/2B_tree_raw.png -->
-![alt text](scrn-2B.jpeg)
+![alt text](scrn-2b.jpeg)
 ---
 
 ## Phase 3: The Index (Staging Area)
@@ -62,12 +62,12 @@ Implemented text-based staging area with atomic writes and change detection.
 
 **Screenshot 3A: pes add and status**
 <!-- Attach: Screenshots/3A_add_status.png -->
-![alt text](scrn-3A.jpeg)
+![alt text](scrn-3a.jpeg)
 
 
 **Screenshot 3B: Index file contents**
 <!-- Attach: Screenshots/3B_index_contents.png -->
-![alt text](scrn-3B.jpeg)
+![alt text](scrn-3b.jpeg)
 
 ---
 
@@ -80,22 +80,22 @@ Implemented commit creation with parent linking and history traversal.
 
 **Screenshot 4A: pes log output**
 <!-- Attach: Screenshots/4A_log.png -->
-![alt text](scrn-4A.jpeg)
+![alt text](scrn-4a.jpeg)
 
 **Screenshot 4B: Object store growth**
 <!-- Attach: Screenshots/4B_objects_growth.png -->
-![alt text](scrn-4B.jpeg)
+![alt text](scrn-4b.jpeg)
 **Screenshot 4C: HEAD and refs**
 <!-- Attach: Screenshots/4C_head_refs.png -->
 
-![alt text](scrn-4C.jpeg)
+![alt text](scrn-4c.jpeg)
 
 ---
 
 ## Final Integration Test
 
 **Screenshot: Full integration test **
-![alt text](scrn-4D.jpeg)
+![alt text](scrn-4d.jpeg)
 ---
 
 ## Phase 5: Branching and Checkout (Analysis)
